@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Users/Blokkies/Downloads/Gaming/Godot_v4.6-stable_win64.exe/Godot_v4.6-stable_win64_console.exe\" --headless --path \"G:/Projects/colsim\" --import)",
+      "Bash(timeout 8 \"/c/Users/Blokkies/Downloads/Gaming/Godot_v4.6-stable_win64.exe/Godot_v4.6-stable_win64_console.exe\" --path \"G:/Projects/colsim\")",
+      "Bash(\"/c/Program Files/Python312/python.exe\" -c \":*)",
+      "Bash(timeout 10 \"/c/Users/Blokkies/Downloads/Gaming/Godot_v4.6-stable_win64.exe/Godot_v4.6-stable_win64_console.exe\" --path \"G:/Projects/colsim\")",
+      "Bash(\"/c/Program Files/Python312/python.exe\" \"G:/Projects/colsim/tools/generate_64_sprites.py\" 2>&1)",
+      "Bash(timeout 12 \"/c/Users/Blokkies/Downloads/Gaming/Godot_v4.6-stable_win64.exe/Godot_v4.6-stable_win64_console.exe\" --path \"G:/Projects/colsim\")",
+      "WebSearch",
+      "WebFetch(domain:atomicrealm.itch.io)",
+      "WebFetch(domain:itch.io)",
+      "WebFetch(domain:opengameart.org)",
+      "Bash(mkdir -p \"G:/Projects/colsim/assets/imports/industrial\" \"G:/Projects/colsim/assets/imports/scifi\")",
+      "Bash(unzip -o \"Sideview Sci-Fi - Patreon Collection.zip\" -d imports/scifi/)",
+      "Bash(unzip -o \"[FREE] Industrial Tileset.zip\" -d imports/industrial/)",
+      "Bash(\"/c/Program Files/Python312/python.exe\" \"G:/Projects/colsim/assets/build_assets.py\")",
+      "Bash(\"/c/Program Files/Python312/python.exe\" -c \"\nfrom PIL import Image\nimport os\nbase = 'G:/Projects/colsim/assets/sprites'\nfor f in ['tiles/terrain_atlas.png', 'tiles/designation_atlas.png', 'colonist/colonist_sheet.png']:\n    p = os.path.join\\(base, f\\)\n    img = Image.open\\(p\\)\n    print\\(f'{f}: {img.size} mode={img.mode}'\\)\n\")",
+      "Bash(\"/c/Program Files/Python312/python.exe\" \"G:/Projects/colsim/scripts/generate_art.py\" 2>&1)",
+      "Bash(\"/c/Program Files/Python312/python.exe\" -c \"\nfrom PIL import Image\nfiles = [\n    'G:/Projects/colsim/assets/sprites/tiles/terrain_atlas.png',\n    'G:/Projects/colsim/assets/sprites/colonist/colonist_sheet.png',\n    'G:/Projects/colsim/assets/sprites/tiles/designation_atlas.png',\n    'G:/Projects/colsim/assets/sprites/background/cityscape.png',\n]\nicons = ['build_ladder','build_wall','build_crate','build_bed','build_floor','build_door',\n         'build_torch','build_pillar','build_mushroom_farm','build_scavenger_post',\n         'build_well','build_research_station']\nfor f in files:\n    im = Image.open\\(f\\)\n    print\\(f'{f.split\\(\\\\\"/\\\\\"\\)[-1]:>30s}  {im.size[0]}x{im.size[1]}  mode={im.mode}'\\)\nfor n in icons:\n    im = Image.open\\(f'G:/Projects/colsim/assets/sprites/ui/{n}.png'\\)\n    print\\(f'{n+\\\\\".png\\\\\":>30s}  {im.size[0]}x{im.size[1]}  mode={im.mode}'\\)\nprint\\(f'Total: {len\\(files\\) + len\\(icons\\)} images'\\)\n\")",
+      "Bash(ls \"G:/Projects/colsim/assets/sprites/ui/build_\"*.png)",
+      "Bash(\"/c/Program Files/Python312/python.exe\" \"G:/Projects/colsim/tools/gen_seamless_64.py\" 2>&1)",
+      "Bash(\"/c/Program Files/Python312/python.exe\" -c \"from PIL import Image; print\\('PIL available'\\)\" 2>&1)",
+      "Bash(\"/c/Program Files/Python312/python.exe\" -c \"\nfrom PIL import Image\natlas = Image.open\\('G:/Projects/colsim/assets/sprites/tiles/terrain_atlas.png'\\)\nprint\\(f'terrain_atlas.png: {atlas.size}'\\)\nfor f in ['build_generator.png', 'build_power_cable.png', 'build_electric_light.png']:\n    img = Image.open\\(f'G:/Projects/colsim/assets/sprites/ui/{f}'\\)\n    print\\(f'{f}: {img.size}'\\)\n\" 2>&1)"
+    ]
+  }
+}

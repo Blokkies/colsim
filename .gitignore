@@ -1,0 +1,25 @@
+# Godot
+.godot/
+*.import
+export_presets.cfg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Downloaded asset packs (large zips)
+assets/imports/
+assets/*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Claude tools
+tools/*.py
